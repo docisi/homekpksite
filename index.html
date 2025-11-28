@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Bookman Old Style", serif;
+        }
+
+        /* Навбар */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            background: #93BFC7;
+            padding: 20px 20px;
+            z-index: 1000;
+             justify-content: center;
+            align-items: center ;
+            
+        }
+
+        nav a {
+            color: #1A2A4F;
+            margin-right: 20px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            
+        }
+
+        /* Блоки */
+        .section {
+            height: 100vh;
+           
+            max-width: 100%;
+            display: flex;
+            font-size: 32px;
+            text-align: center; 
+            justify-content: center;
+            align-items: center ;
+            padding-top: 20px;
+            padding-bottom: 20px;
+
+        }
+
+       
+
+        .portret{
+            flex-direction: column;
+        }
+        .portret-img{
+            max-height:400px ;
+        }
+
+        .line{
+            height: 5px;
+            width: 100%;
+            color: rgb(255, 255, 255);
+        }
+        #block1 {
+             background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("http://korpk.org.ua/wp-content/uploads/2020/02/IMG_9513.jpg");
+             color: #1A2A4F;
+              padding-top: 70px; /* щоб блок не ховався під навбар */
+             
+            }
+        #block2 { background: #ABE7B2; }  
+         #administration { background: #ABE7B2; }    
+         #base-info {
+            background: #ABE7B2;
+           
+         }
+        #block3 { 
+            background: #CBF3BB; }
+
+        #block4 {
+             background: #ABE7B2;
+        }
+         #block5 { 
+            background: #CBF3BB; }
+
+        #block6 {
+             background: #ABE7B2;
+        }
+ #block7 { 
+            background: #CBF3BB; }
+        .frame {
+    background-color: var(--background-color-neutral-subtle, #f8f9fa);
+    border: 1px solid var(--border-color-subtle, #c8ccd1);
+    margin: 10px;
+    width: 30%;
+        height: 100%;
+        font-size: 2.5vh;
+        padding: 1%;
+        }
+    .volunteering-text{
+        text-align: left;
+        font-size: 70%;
+    }
+        .content-box {
+            margin: 10px;
+            
+        }
+       .start-block {
+        color: #ffffff;
+         font-weight: bold;
+       }
+       .small-image {
+
+        max-width:800px; 
+    height: auto;
+       }
+       .history-img{
+        max-width: 80%;
+       }
+    </style>
+</head>
+<body>
+
+<nav>
+    
+    <a href="#base-info">Загальна інформація</a>
+    <a href="#block3">Вступнику</a>
+    <a href="#block4">Студентське життя</a>
+     <a href="#block5">Матеріально-технічна база</a>
+     <a href="#block6">Контакти та спілкування</a>
+     <a href="#block7">Волонтерство</a>
+</nav>
+
+
+<div id="block1" class="section">
+    
+    <div class="content-box start-block">
+        Коростишівський педагогічний фаховий коледж ім. Івана Франка — один із найстаріших та найвідоміших закладів освіти Житомирської області. Коледж готує висококваліфікованих педагогів, які працюють у закладах освіти по всій Україні.
+Навчальний заклад поєднує багаторічні традиції з сучасними технологіями навчання, забезпечуючи студентам комфортне та ефективне освітнє середовище.
+
+    </div>
+</div>
+
+<div class="line">
+
+</div>
+
+<div class="section" id = 'base-info'>
+<!-- ВЕРНИСЬ ПЖ ПЖ ПЖ ПЖ  -->
+    <div class="frame">
+         <div class="content-box">
+        <img class="content-box portret-img" src="http://korpk.org.ua/wp-content/uploads/2020/02/univercity_herb-580x580.png" alt="">
+    </div>
+    <div class="content-box">
+        Коледж готує педагогів для дитячих садків, початкових шкіл та середньої освіти.
+         Тут також можна опановувати мистецтво, дизайн та технології. Освітні програми адаптовані до сучасних вимог, 
+         а практичні заняття допомагають студентам легко переходити від теорії до реальної роботи в школах.
+    </div>
+    </div>
+
+    <div class="frame">
+               <div class="content-box">
+        <img class="small-image portret-img" src="http://krlyceum1.hostenko.net/wp-content/uploads/2021/11/%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F_viber_2021-11-25_18-00-19-538-768x768.jpg" alt="">
+    </div>
+    <div class="content-box">
+        Павло Миколайович Позняков <br>
+    Директор
+    <br>
+        Компетентний,відкритий до нових пропозицій.
+
+    </div>
+       
+    </div>
+
+    <div class="frame">
+        <div class="content-box">
+        <img class="small-image portret-img history-img" src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw6qLorVnaRoPjpe9ujWpxXERsKG5QGl6_kiowssTIaNC86VTwSqmc835WxgU-07_zLFBYzrssuCZqfR5DvHRMRWTZrXSb5XI_yceNNlIBh_dnfNZhKUKGQrrcR9Qar0zkiU4h-=s680-w680-h510-rw" alt="">
+        <img class="small-image portret-img" >
+
+                 Коростишівський педагогічний фаховий коледж імені І.Я. Франка – державний навчальний
+         заклад фахової передвищої освіти, що готує вчителів початкових класів (денна та заочна форма)
+         , вчителів трудового навчання та фізичної культури (денна форма).
+<br>
+Коледж засновано 22 жовтня 1869 року як “Учительська семінарія Південно-Західного краю”, у 
+1873 році переведено до Коростишева і перейменовано на Коростишівську учительську семінарію.
+ У 1924 році заклад отримав ім’я І.Я. Франка. З 1944 року мав статус педагогічного училища, у 
+ 2003 році – коледж. З 2007 року готує молодших спеціалістів зі спеціальності “Фізичне виховання”.
+        </div>
+        
+    </div>
+</div>
+
+
+
+<div id="block3" class="section">
+ 
+    <div class="content-box">
+        У коледжі завжди раді новим студентам. Тут допомагають обрати напрямок, пояснюють умови навчання та підтримують кожного абітурієнта 
+        у його першому кроці до педагогічної професії. Студенти отримують не лише освіту, а й дружню атмосферу та можливість проявити свої таланти.
+
+    </div>
+    <div class="content-box">
+        <img class="small-image" src="https://scontent-iev1-1.xx.fbcdn.net/v/t39.30808-6/584305887_2045977902805015_8206516820839859521_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=nSquO9kN-mIQ7kNvwH5plpQ&_nc_oc=AdnoV2sxDPUpMyUjj8anLuRYUvt8jg-9f_bIo0gwhQsS9FhvsjbzRc9ZG-8y_S2REcU&_nc_zt=23&_nc_ht=scontent-iev1-1.xx&_nc_gid=U0HBfp_ydw1Be2RKR18xSg&oh=00_AfhVm8pTKdpgph-ciXjvwiXY60aUdksGVn7xIVI1hX9DFQ&oe=692BA493" alt="">
+    </div>
+</div>
+
+<div id="block4" class="section">
+    <div class="content-box">
+        <img class="small-image" src="https://scontent-iev1-1.xx.fbcdn.net/v/t39.30808-6/549229287_1993493061386833_4438553739785697526_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=107&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=iqM0_ugmuZEQ7kNvwE0WF0M&_nc_oc=Adk0wtRg5rbkIFwnV9s9uNpCgv5ZFtnSMoOp978jjs7zA84CRc8jSWbf1jP1KW14HrU&_nc_zt=23&_nc_ht=scontent-iev1-1.xx&_nc_gid=uhQLdHiC7BcwL5wDMTiiSw&oh=00_AfhfkwgKi_nrMOS3_IqGhjqyNPTN7TayPFeGGrT9H0nM8Q&oe=692BAA5A" alt="">
+    </div>
+    <div class="content-box">
+       Життя в коледжі насичене: творчі гуртки, музичні та художні студії, спортивні змагання, культурні заходи. Студенти
+        беруть участь у конференціях та фестивалях, вчаться працювати в команді і
+        відкривати свої таланти. Тут завжди знайдеться щось цікаве для кожного.
+    </div>
+        
+
+</div>
+
+<div id="block5" class="section">
+ 
+    <div class="content-box">
+       Коледж оснащений сучасними класами та лабораторіями, комп’ютерними та мультимедійними кабінетами. Є спортивні зали,
+        бібліотека з читальними залами, художні та музичні студії. Для іногородніх студентів доступний затишний гуртожиток.
+    </div>
+    <div class="content-box">
+        <img src="https://vektorus.ru/image/data/articles/reviews/vidy-stankov/1598346200AvFkepF5Fn_1.jpg" alt="">
+    </div>
+</div>
+
+<div id="block6" class="section">
+    <div class="content-box">
+        <img class="small-image" src="https://scontent-iev1-1.xx.fbcdn.net/v/t39.30808-6/580989521_2043615443041261_4831899719982820941_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=EulSrFi5J1YQ7kNvwGhyTYD&_nc_oc=AdkpIr06gFxsSXOLsvlPNJfWoPgqbZqrtd8Gt3fljgBwFOhe1LXCv-vdigfgaSopsRw&_nc_zt=23&_nc_ht=scontent-iev1-1.xx&_nc_gid=oASJKGygIwzpw6fbk7dl5g&oh=00_AfgPZ84s1YHqquKSekMnrlE__kb6pU8YAKxzNoOCcSsKWA&oe=692BA4EA" alt="">
+    </div>
+    <div class="content-box">
+      Коледж завжди відкритий для спілкування: тут можна отримати консультацію, дізнатися про навчальні 
+      програми та події. Педагоги завжди готові відповісти на запитання та допомогти студентам у навчанні та творчому розвитку.
+    </div>
+        
+
+</div>
+
+<div id="block7" class="section">
+   
+    <div class="content-box volunteering-text">
+      Коростишівський педагогічний коледж імені І.Я. Франка активно підтримує волонтерський рух серед
+       студентів та викладачів. Волонтерство у коледжі спрямоване на соціальну підтримку місцевої громади,
+        допомогу школам та дитячим садкам, участь у благодійних акціях, культурно-освітніх і спортивних проєктах.
+<br>
+<br>
+Студенти коледжу регулярно беруть участь у благодійних заходах, збирають допомогу для дітей-сиріт, ветеранів та малозабезпечених сімей.
+ Волонтерські ініціативи включають проведення майстер-класів, освітніх занять для школярів, організацію дозвілля для дітей та молоді, 
+ участь у екологічних акціях та соціальних проектах.
+<br>
+<br>
+Викладачі коледжу підтримують студентів у волонтерських проєктах, сприяють розвитку лідерських та організаторських здібностей, 
+а також формуванню громадянської відповідальності. Волонтерська діяльність є невід’ємною частиною виховної роботи коледжу та сприяє
+ розвитку соціальної активності і відповідальності молоді.
+    </div>
+        
+     <div class="content-box">
+        <img class="small-image" src="https://i.postimg.cc/sxv1wFYr/Snimok-ekrana-2025-11-25-182941.png" alt="">
+    </div>
+</div>
+
+</body>
+</html>
